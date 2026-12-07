@@ -1,0 +1,6 @@
+storage/
+backups/
+.env
+node_modules/
+*.log
+test-results.json
